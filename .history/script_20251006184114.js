@@ -1,0 +1,1 @@
+let const name = new type(arguments);
